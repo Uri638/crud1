@@ -1,0 +1,117 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Contenedor de bienvenida */
+.welcome-container {
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(135deg, #6e8efb, #a777e3);
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    max-width: 500px;
+    width: 90%;
+    color: rgb(255, 255, 255);
+    animation: fadeIn 1s ease-in;
+}
+
+/* Animación de entrada */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Título */
+.welcome-container h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* Párrafo */
+.welcome-container p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+    opacity: 0.9;
+}
+
+/* Botón mejorado */
+.submit-button {
+    background-color: #ffcc00;
+    color: #333;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1.1em;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(255, 204, 0, 0.4);
+}
+
+.submit-button:hover {
+    background-color: #e6b800;
+    transform: translateY(-2px);
+    box-shadow: 0 7px 20px rgba(255, 204, 0, 0.5);
+}
+
+/* Ajustes generales (mantén o ajusta según necesites) */
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.song-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.song-table th, .song-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: left;
+}
+
+.song-table th {
+    background-color: #f8f9fa;
+}
+
+.edit-song {
+    color: #007bff;
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+.edit-song:hover {
+    text-decoration: underline;
+}
+
+.delete-song {
+    color: #dc3545;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.delete-song:hover {
+    text-decoration: underline;
+}
+
+.success-message {
+    color: #28a745;
+    margin-bottom: 15px;
+}
